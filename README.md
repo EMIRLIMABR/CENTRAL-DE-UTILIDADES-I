@@ -1,4 +1,4 @@
-PROGRAMAÇÃO WEB I
+# PROGRAMAÇÃO WEB I
 Repositório dedicado ao estudo e desenvolvimento de páginas web, laboratórios práticos de código e fundamentos de HTML, CSS e JavaScript.
 
 Integração das ferramentas com a página Web; Foram criados na ferramenta: ● Criar campos de entrada e formulários adequados para cada ferramenta. ● Utilização de JavaScript para selecionar e manipular os elementos HTML. ● Associar eventos aos elementos da página para executar as operações. ● Apresentar os resultados diretamente na interface, sem utilizar alert(). ● Validar os dados informados pelo usuário e apresentar mensagens de orientação quando necessário. ● Organize uma página para facilitar a navegação e a utilização das quatro ferramentas.
